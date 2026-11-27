@@ -13,3 +13,10 @@
 - Added to our objectives how we can design our app differently compares to available apps/tools. (Contributed by: Amara Niña C. Saludares)
 ## Version v1.2.1 - 2026-10-22
 -The repository name and the name that was entered in the README file which was originally "CS-2-ILA_COSTA_SALUDARES_RIEL_JASMINE" was changed to "CS-2-PROJECT_COSTA_SALUDARES_RIEL_JASMINE". (Contributed by: Winzy Rhoanne O. Costa)
+## Version v1.3.1 - 2026-11-27
+- The project title of the project proposal was changed to "Personalized Water Intake Calculator, Tracker, and Evaluator". (Contributed by: Winzy Rhoanne O. Costa)
+- The second paragraph in the planned objectives part of the project proposal was moved to the problem statement. (Contributed by: Winzy Rhoanne O. Costa)
+- Rephrased the planned objectives of the project and made them bullet points. (Contributed by: Winzy Rhoanne O. Costa)
+- Made a reference list for the project proposal. (Contributed by: Winzy Rhoanne O. Costa)
+- Made a flowchart for our project proposal. (Contributed by: Winzy Rhoanne O. Costa)
+- Submitted the UPDATED PROJECT PROPOSAL #2
