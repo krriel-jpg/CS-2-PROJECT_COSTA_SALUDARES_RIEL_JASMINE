@@ -1,33 +1,15 @@
 # CS-2-PROJECT_COSTA_SALUDARES_RIEL_JASMINE
-## Project Title: The Water Tracker Intake Questionnaire (With Guaranteed Results!) 
+## Project Title: Personalized Water Intake Calculator, Tracker, and Evaluator
 ## Project Description:
 This is a simple python program that tracks the daily water intake of the user and determines whether they drank enough using factors like weight, exercise frequency, sex, and age.
 ## Features
-Features:
-
-- Enter user's name, their weight, exercise frequency, sex, water goal intake, and age.
-
-- Show options for exercise frequency: 
-A. Never
-B. Rarely
-C. Normally
-D. Frequently
-E. Always
-
-- Calculate the base water goal in cups of the user by dividing their body weight in pounds by 16.
-
-- Show options for biological sex:
-M. Male: Adds 3 extra cups to the goal for average muscle mass needs.
-F. Female: Uses the regular baseline amount.
-
-- Shows rules based on age groups:
-Under 14: Sets small goal because they have smaller bodies.
-14-59: Uses the standard baseline based on body weight.
-60 and above: Sets a safe minimum goal to protect older adults from dehydration.
-
-- Ask the user's water intake and the time of the drink inside a loop until they choose to end the day, to see if they reached their target or if they need to drink more.
-
-- Use a variable to hold the total cups of water and compare it to the goal to see if the target was achieved at the end of the day.
+• User’s Profile: Enter user's name, their weight, exercise frequency, sex, water goal intake, and age. 
+• Core Logic: Calculate the base water goal in cups of the user by dividing their body weight in 
+pounds by 16 (Medical News Today).
+• Biological Sex Adjustment: Show options for biological sex: M. Male: Adds 3 extra cups to the goal for average muscle mass needs. F. Female: Uses the regular baseline amount (USGS Water Science School). 
+• Goal Adjustments: Under 14: The program isn’t targeted to users under 14. 14-59: Uses the standard baseline based on body weight. 60 and above: Sets a safe minimum goal to protect older adults from dehydration (National Council on Aging). 
+• Daily Water Intake Logging: Ask the user's water intake inside a loop until they choose to end the day, to see if they reached their target or if they need to drink more. 
+• Target Achievement Evaluation: Use a variable to hold the total cups of water and compare it to the goal to see if the target was achieved at the end of the day. 
 
 ## How to run the program
 
